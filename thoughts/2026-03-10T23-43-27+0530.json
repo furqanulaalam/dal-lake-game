@@ -1,0 +1,4 @@
+{
+  "prop": "add a readme file explaining the project and push the code to github",
+  "thought": "Add a concise project README that explains the game, controls, local run instructions, and file layout. Then inspect the Git state, commit the current project files on the existing main branch, and push to the configured GitHub remote if authentication and network access allow it."
+}

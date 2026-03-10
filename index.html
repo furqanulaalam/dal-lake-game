@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dal Lake Drift</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Dal Lake, Srinagar</p>
+        <h1>Dal Lake Drift</h1>
+        <p class="subtitle">
+          Guide your shikara through lotus patches, floating crates, and reed
+          clusters. Dodge one more obstacle, then one more after that.
+        </p>
+      </section>
+
+      <section class="layout">
+        <div class="game-panel">
+          <div class="hud">
+            <div class="hud-chip">
+              <span class="label">Score</span>
+              <strong id="scoreValue">0</strong>
+            </div>
+            <div class="hud-chip">
+              <span class="label">Best</span>
+              <strong id="bestValue">0</strong>
+            </div>
+            <div class="hud-chip">
+              <span class="label">Lake Mood</span>
+              <strong id="difficultyValue">Calm</strong>
+            </div>
+          </div>
+
+          <div class="canvas-wrap">
+            <canvas
+              id="gameCanvas"
+              width="1200"
+              height="720"
+              aria-label="Dal Lake Drift game canvas"
+            ></canvas>
+
+            <div class="overlay" id="startOverlay">
+              <p class="overlay-kicker">Forever run</p>
+              <h2>Ride the shikara.</h2>
+              <p>
+                Use arrow keys, WASD, or drag on the lake. Every obstacle you
+                slip past adds a point. One hit ends the ride.
+              </p>
+              <button id="startButton" type="button">Start Journey</button>
+            </div>
+
+            <div class="overlay hidden" id="gameOverOverlay">
+              <p class="overlay-kicker">Ride over</p>
+              <h2 id="gameOverTitle">A reed cluster won.</h2>
+              <p id="gameOverText">You dodged 0 obstacles.</p>
+              <button id="restartButton" type="button">Ride Again</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="side-panel">
+          <article class="info-card">
+            <h3>Controls</h3>
+            <p>
+              Move with <strong>WASD</strong> or <strong>arrow keys</strong>.
+              On touch screens, drag the shikara directly across the lake.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Progression</h3>
+            <p>
+              The current grows faster over time. Spawn gaps tighten, obstacle
+              patterns stack, and the lake becomes less forgiving.
+            </p>
+          </article>
+
+          <article class="info-card accent-card">
+            <h3>Setting</h3>
+            <p>
+              Snowy ridges, houseboats, lotus blooms, and warm market colors
+              frame the ride to keep the lake lively even when the pressure
+              rises.
+            </p>
+          </article>
+        </aside>
+      </section>
+    </main>
+
+    <script src="./src/game.js"></script>
+  </body>
+</html>

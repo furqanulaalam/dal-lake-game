@@ -1,0 +1,4 @@
+{
+  "prop": "create a browser based game based in the Dal lake in Kashmmir. The objective should be to ride the shikara on the lake while random obstacles pop up, adding a score point for each obstacle dodged. The game should go on forever unless an obstacle hits. Make the game progressively harder. Make the game visually appealing and fun. Write good quality code. Make the best game you can.",
+  "thought": "Build a dependency-free browser game as a polished static site so it runs immediately in the empty repository. Use a canvas-based endless dodging loop with responsive controls, score tracking, collision detection, obstacle variety, and time-plus-score difficulty scaling, then pair it with a Dal Lake-inspired visual treatment and clear start and restart states."
+}

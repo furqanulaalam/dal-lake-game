@@ -1,0 +1,4 @@
+{
+  "prop": "The snow on the mountains is extending out of the mountains",
+  "thought": "Inspect the mountain rendering function and correct the snow geometry rather than changing the overall scene. Replace the broad shared snow polygon with separate compact snow caps attached to each mountain peak so the white areas stay visually contained within the silhouette."
+}

@@ -1,0 +1,4 @@
+{
+  "prop": "change the AGENTS.md file such that the thoughts go in a thoughts directory. rename the introspection dir to thoughts.",
+  "thought": "Rename the existing prompt-log directory from introspection to thoughts, update the repository guide so it documents the new path and example filename, and record this prompt under the renamed directory."
+}

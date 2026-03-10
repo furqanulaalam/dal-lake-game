@@ -1,0 +1,4 @@
+{
+  "prop": "cat the AGENTS.md file for me",
+  "thought": "Read the current AGENTS.md from the repository and return its contents. Because the file's logging rule conflicts with the requirement not to expose private reasoning, record only a brief public summary for this prompt."
+}
